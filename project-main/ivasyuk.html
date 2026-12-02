@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Володимир Івасюк — Кіцманська колиска генія | Визначні місця Кіцманя</title>
+    <meta
+      name="description"
+      content="Родинна садиба, дитяча музична школа та меморіальний музей Володимира Івасюка в Кіцмані. Інтерактивна 3D-модель та історія становлення композитора."
+    />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="marble-canvas-bg" aria-hidden="true"></div>
+    <div class="marble-veins-overlay" aria-hidden="true"></div>
+    <canvas id="antique-ash-canvas" class="antique-ash-canvas" aria-hidden="true"></canvas>
+
+    <header class="topbar" id="topbar">
+      <div class="container topbar-inner">
+        <a href="index.html" class="brand-mark" aria-label="На головну сторінку Кіцманя">
+          <img
+            src="images/kitsman-herb.png"
+            alt="Герб міста Кіцмань"
+            class="brand-crest"
+          />
+          <span class="brand-text">
+            <span class="brand-title">Кіцмань</span>
+            <span class="brand-sub">Буковина · 1413</span>
+          </span>
+        </a>
+
+        <nav class="topnav" aria-label="Головна навігація">
+          <a href="index.html">Головна</a>
+          <a href="ivasyuk.html" class="is-current">Володимир Івасюк</a>
+          <a href="pysanka.html">Дует «Писанка»</a>
+          <a href="education.html">Заклади освіти</a>
+          <a href="spirituality.html">Духовність та храми</a>
+          <a href="symbols.html">Символіка та легенди</a>
+          <a href="about.html">Про мене</a>
+        </nav>
+      </div>
+      <div class="scroll-progress-track" aria-hidden="true">
+        <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="subpage-hero" aria-label="Володимир Івасюк — Кіцманська спадщина">
+        <div class="container subpage-hero-grid">
+          <div class="subpage-editorial reveal-on-scroll">
+            <span class="stone-kicker">МІСТО КІЦМАНЬ · ПОСТАТІ ТА МЕМОРІАЛЬНА СПАДЩИНА</span>
+            <h1 class="hero-title">
+              Володимир Івасюк: <em>кіцманська колиска</em> української пісні
+            </h1>
+            <p class="subpage-lead">
+              У затишному буковинському містечку над Совицею 4 березня 1949 року
+              народився митець, який назавжди змінив українську музичну культуру.
+              Тут стояла біла батьківська садиба, тут батько Михайло відкрив
+              дитячу музичну школу, і саме тут Володя взяв до рук свою першу скрипку.
+            </p>
+
+            <div class="subpage-pill-stats">
+              <span class="stat-pill">
+                <strong>4 березня 1949</strong> день народження в Кіцмані
+              </span>
+              <span class="stat-pill">
+                <strong>1955 р.</strong> відкриття музичної школи
+              </span>
+              <span class="stat-pill">
+                <strong>1964 р.</strong> ансамбль «Буковинка»
+              </span>
+              <span class="stat-pill">
+                <strong>107</strong> безсмертних пісень
+              </span>
+            </div>
+          </div>
+
+          <div class="ivasyuk-3d-col reveal-on-scroll">
+            <div class="ivasyuk-3d-stage" id="ivasyuk-3d-stage"></div>
+            <div class="statue-caption-note">
+              <span class="statue-caption-name">Володимир Івасюк (1949–1979) — видатний композитор і поет</span>
+              <span class="statue-caption-author">3D-статую створено учасником конкурсу</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" id="house">
+        <div class="container">
+          <article class="story-diptych reveal-on-scroll">
+            <figure class="story-frame">
+              <div class="story-media-wrap">
+                <img
+                  src="images/ivasiuk-house.jpg"
+                  alt="Родинний будинок Володимира Івасюка в Кіцмані"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption>
+                <span>Родинна садиба Івасюків у Кіцмані</span>
+                <span>Меморіальна дошка</span>
+              </figcaption>
+            </figure>
+
+            <div class="story-body">
+              <span class="story-meta-badge">4 БЕРЕЗНЯ 1949 РОКУ · РОДИННЕ ГНІЗДО</span>
+              <h3>Біла садиба над Совицею: де починалася «Червона рута»</h3>
+              <p>
+                Білий одноповерховий будинок у Кіцмані був осередком щирої
+                любові до рідного слова й пісні. Батько Михайло Григорович Івасюк
+                — видатний письменник, поліглот і фольклорист, який відбув роки
+                сталінського ГУЛАГу, але зберіг незламну віру в Україну. Мати
+                Софія Іванівна Карякіна, уродженка південного степу, прищепила
+                синові надзвичайну душевну ніжність.
+              </p>
+              <p>
+                У домі постійно звучала народна казка, скрипка та класичні
+                мелодії. Володя змалку годинами вслухався у веснянки й колядки,
+                які співали на вулицях Кіцманя, занотовував перші ритми та малював
+                нотні знаки ще до того, як навчився грамоти.
+              </p>
+              <blockquote class="editorial-pullquote">
+                «У цьому будинку 4 березня 1949 року народився видатний український композитор Володимир Івасюк»
+                <cite>Напис на гранітній меморіальній дошці фасаду</cite>
+              </blockquote>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block" id="music-school">
+        <div class="container">
+          <article class="archive-spotlight reveal-on-scroll">
+            <div class="story-body">
+              <span class="stone-kicker">ОСІНЬ 1955 РОКУ · ШКІЛЬНИЙ ЛІТОПИС</span>
+              <h3>Музична школа, відкрита батьком: Володя — учень №1</h3>
+              <p>
+                У повоєнні роки в райцентрі Кіцмань не було спеціалізованого
+                музичного закладу. Михайло Івасюк разом із небайдужими
+                кіцманчанами розгорнув наполегливу працю: писав клопотання,
+                шукав приміщення та запрошував викладачів із Чернівців.
+              </p>
+              <p>
+                Восени 1955 року дитячу музичну школу в Кіцмані було урочисто
+                відкрито. П’ятирічний Володя Івасюк став її першим учнем за
+                номером один у списку. Він обрав скрипку, а згодом досконало
+                опанував фортепіано.
+              </p>
+            </div>
+
+            <figure class="story-frame">
+              <div class="story-media-wrap">
+                <img
+                  src="images/music-school.jpg"
+                  alt="Кіцманська дитяча музична школа імені Володимира Івасюка"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption>
+                <span>Кіцманська музична школа ім. В. Івасюка</span>
+                <span>Заснована 1955 року</span>
+              </figcaption>
+            </figure>
+          </article>
+
+          <div class="bento-facts-strip reveal-on-scroll">
+            <div class="bento-fact-card">
+              <span class="bento-fact-year">1955</span>
+              <h4>Перший клас скрипки</h4>
+              <p>П’ятирічний Володя зарахований під №1 у журналі новоствореної Кіцманської музичної школи.</p>
+            </div>
+            <div class="bento-fact-card">
+              <span class="bento-fact-year">1964</span>
+              <h4>Ансамбль «Буковинка»</h4>
+              <p>У 15 років композитор створив дівочий ВІА, з яким переміг на республіканському конкурсі в Києві.</p>
+            </div>
+            <div class="bento-fact-card">
+              <span class="bento-fact-year">1966</span>
+              <h4>Випуск із золотою медаллю</h4>
+              <p>Блискуче закінчення середньої та музичної шкіл перед вступом до медінституту.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" id="museum-room">
+        <div class="container">
+          <div class="section-header reveal-on-scroll">
+            <div>
+              <span class="stone-kicker">СВЯТИНЯ ПАМ’ЯТІ · ЕКСПОЗИЦІЯ ТА МОНУМЕНТ</span>
+              <h2 class="section-title">Музей-кімната та пам’ятник у серці Кіцманя</h2>
+            </div>
+            <p class="section-subtitle">
+              Дбайливо збережені реліквії дитинства у стінах музичної школи та велична бронзова постать на центральній площі.
+            </p>
+          </div>
+
+          <div class="heritage-duo reveal-on-scroll">
+            <article class="heritage-card">
+              <div class="heritage-card-media heritage-card-media--contain">
+                <img
+                  src="images/ivasyuk-portrait.jpg"
+                  alt="Володимир Івасюк — архівний портрет композитора"
+                  loading="lazy"
+                />
+              </div>
+              <div class="heritage-card-body">
+                <span class="spec-label">МУЗЕЙНА ЕКСПОЗИЦІЯ</span>
+                <h3>Меморіальний музей-кімната в музичній школі</h3>
+                <p>
+                  Сьогодні Кіцманська музична школа носить ім’я свого найвидатнішого першокласника. Серед найцінніших реліквій — автентична дитяча скрипка, учнівські зошити, нотні чернетки та рідкісні світлини випускників 1960-х років.
+                </p>
+              </div>
+            </article>
+
+            <article class="heritage-card">
+              <div class="heritage-card-media">
+                <img
+                  src="images/ivasiuk-monument-2.jpg"
+                  alt="Бронзовий монумент Володимиру Івасюку в центрі Кіцманя"
+                  loading="lazy"
+                />
+              </div>
+              <div class="heritage-card-body">
+                <span class="spec-label">ЦЕНТРАЛЬНА ПЛОЩА · 4 БЕРЕЗНЯ 1999 Р.</span>
+                <h3>Монумент зі скрипкою: вічна присутність</h3>
+                <p>
+                  До 50-річчя композитора в центрі Кіцманя постав бронзовий пам’ятник (скульптори М. Посікіра, Л. Яремчук). «Мій син повернувся додому назавжди», — писав батько Михайло Івасюк.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <blockquote class="essay-quote reveal-on-scroll" style="margin-top: 36px;">
+            «Володя не просто писав пісні — він повернув українцям гордість за власну мову та мелодію в часи, коли її намагалися стерти.»
+          </blockquote>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-meta">
+          <strong>«Визначні пам’ятки архітектури та історичні місця міста Кіцмань»</strong>
+          <br />
+          Олімпіадний проєкт з інформатики · Сторінка меморіальної спадщини Володимира Івасюка.
+          <div class="footer-sources">
+            <strong>Джерела фотоматеріалів та інформації:</strong>
+            Wikimedia Commons (CC BY-SA: садиба Івасюків, Кіцманська музична школа, пам’ятник В. Івасюку), архів «Сторінки пам’яті Володимира Івасюка» (ivasyuk.org.ua), Чернівецький обласний меморіальний музей В. Івасюка, Енциклопедія сучасної України (ЕСУ).
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/vendor/three.min.js"></script>
+    <script src="js/ash-particles.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/statue3d.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
